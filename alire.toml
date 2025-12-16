@@ -1,0 +1,10 @@
+name = "adder"
+description = ""
+version = "0.1.0-dev"
+
+authors = ["Tomek Walkuski"]
+maintainers = ["Tomek Walkuski <git@tomekw.com>"]
+maintainers-logins = ["tomekw"]
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+website = ""
+tags = []
